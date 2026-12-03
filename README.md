@@ -1,8 +1,8 @@
 # The Router's Alibi
 
-[![make.fun](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/badge.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![make.fun rank](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![make.fun reward](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/mizuseii/u-adzinsyariif-the-router-s-alibi-28df300e/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/mizuseii/u-adzinsyariif-the-router-s-alibi-28df300e/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
 One funny line, spoken in the voice of a WiFi router explaining why it
 dropped the connection at exactly the worst possible moment — mid-interview,
